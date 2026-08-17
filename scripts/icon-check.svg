@@ -1,0 +1,28 @@
+<svg width="1024" height="1024" viewBox="0 0 320 320" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="sunset" x1="0.1" y1="0" x2="0.9" y2="1">
+<stop offset="0" stop-color="#FF9A5A"/>
+<stop offset="0.45" stop-color="#FF4D8D"/>
+<stop offset="1" stop-color="#6C2BD6"/>
+</linearGradient>
+<radialGradient id="glowPink" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#FF5EA8" stop-opacity="0.4"/>
+<stop offset="1" stop-color="#FF5EA8" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="checkGrad" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#FFFFFF"/>
+<stop offset="1" stop-color="#FFE3EE"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="320" height="320" rx="72" fill="url(#sunset)"/>
+<rect x="7" y="7" width="306" height="306" rx="66" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2"/>
+<ellipse cx="160" cy="64" rx="150" ry="58" fill="#ffffff" opacity="0.13"/>
+<circle cx="150" cy="168" r="124" fill="url(#glowPink)"/>
+<polyline points="96,170 140,214 238,92" fill="none" stroke="#FF3D86" stroke-opacity="0.12" stroke-width="50" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="96,170 140,214 238,92" fill="none" stroke="#FF73AD" stroke-opacity="0.20" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="96,170 140,214 238,92" fill="none" stroke="url(#checkGrad)" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="96,170 140,214 238,92" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="258,60 262,70 272,74 262,78 258,88 254,78 244,74 254,70" fill="#ffffff" opacity="0.95"/>
+<circle cx="282" cy="60" r="5" fill="#ffffff" opacity="0.9"/>
+<circle cx="240" cy="52" r="3.5" fill="#FFD9E6" opacity="0.85"/>
+</svg>

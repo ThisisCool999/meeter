@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copy this to Meeter/Supabase.plist and fill in your two values (Supabase -> Settings -> API). -->
+<!-- SupabaseRef = the <ref> in https://<ref>.supabase.co. SupabaseAnonKey = the anon/publishable key. -->
+<!-- Meeter/Supabase.plist is git-ignored. If it's missing, the app just runs local-only. -->
+<plist version="1.0">
+<dict>
+	<key>SupabaseRef</key>
+	<string></string>
+	<key>SupabaseAnonKey</key>
+	<string></string>
+</dict>
+</plist>
